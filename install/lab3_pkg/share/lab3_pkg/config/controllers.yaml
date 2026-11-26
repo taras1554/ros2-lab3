@@ -1,0 +1,28 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 20  # 20 Гц (період квантування T = 50 мс)
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    forward_position_controller:
+      type: forward_command_controller/ForwardCommandController
+
+    joint_trajectory_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+forward_position_controller:
+  ros__parameters:
+    joints:
+      - joint1
+    interface_name: position
+
+joint_trajectory_controller:
+  ros__parameters:
+    joints:
+      - joint1
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity

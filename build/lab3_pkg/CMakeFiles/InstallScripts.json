@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/taras/ros2_lab3/build/lab3_pkg/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

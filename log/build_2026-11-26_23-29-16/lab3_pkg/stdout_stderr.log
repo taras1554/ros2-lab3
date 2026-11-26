@@ -1,0 +1,125 @@
+[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+[0m
+-- The C compiler identification is GNU 15.2.0
+-- The CXX compiler identification is GNU 15.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+-- Found rclcpp: 32.0.3 (/opt/ros/lyrical/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.10.2 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 9.4.10 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found std_msgs: 5.9.3 (/opt/ros/lyrical/share/std_msgs/cmake)
+[33mCMake Warning (dev) at CMakeLists.txt:14 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.90.0/BoostConfig.cmake (found version "1.90.0")
+-- Found behaviortree_cpp: 4.10.0 (/opt/ros/lyrical/share/behaviortree_cpp/cmake)
+-- Configuring done (1.9s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/taras/ros2_lab3/build/lab3_pkg
+[ 16%] [32mBuilding CXX object CMakeFiles/hotel_fsm_smacc2.dir/src/hotel_fsm_smacc2.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/p_controller_sim.dir/src/p_controller_sim.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/hotel_bt.dir/src/hotel_bt.cpp.o[0m
+[01m[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[01m[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:226:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kvoid boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::[01;32m[Kprocess_queued_events[m[K() [35m[K[with MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator][m[K[m[K’ is private within this context
+  226 |     [01;31m[Ksm.process_queued_events()[m[K;
+      |     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:9[m[K:
+[01m[K/usr/include/boost/statechart/state_machine.hpp:903:10:[m[K [01;36m[Knote: [m[Kdeclared private here
+  903 |     void [01;36m[Kprocess_queued_events[m[K()
+      |          [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+/usr/include/boost/statechart/state_machine.hpp: In instantiation of ‘[01m[KTarget boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::[01;32m[Kstate_cast[m[K() const [35m[K[with Target = hotel_smacc2::StCheckSupplies*; MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator][m[K[m[K’:
+[01m[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:211:66:[m[K   required from here
+  211 |    if (auto * s = [01;36m[Ksm.state_cast<hotel_smacc2::StCheckSupplies *>()[m[K) {
+      |                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[01m[K/usr/include/boost/statechart/state_machine.hpp:304:29:[m[K [01;31m[Kerror: [m[Kcannot ‘[01m[Kdynamic_cast[m[K’ ‘[01m[Kboost::statechart::detail::state_cast_impl_pointer_target::deref_if_necessary<boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy> >(pCurrentState)[m[K’ (of type ‘[01m[Kconst class boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy>*[m[K’) to type ‘[01m[Kstruct hotel_smacc2::StCheckSupplies*[m[K’ (conversion casts away constness)
+  304 |             Target result = [01;31m[Kdynamic_cast< Target >([m[K
+      |                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+  305 | [01;31m[K              impl::deref_if_necessary( pCurrentState ) )[m[K;
+      |               [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+/usr/include/boost/statechart/state_machine.hpp: In instantiation of ‘[01m[KTarget boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::[01;32m[Kstate_cast[m[K() const [35m[K[with Target = hotel_smacc2::StInspectStains*; MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator][m[K[m[K’:
+[01m[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:213:73:[m[K   required from here
+  213 | se if (auto * s = [01;36m[Ksm.state_cast<hotel_smacc2::StInspectStains *>()[m[K) {
+      |                   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[01m[K/usr/include/boost/statechart/state_machine.hpp:304:29:[m[K [01;31m[Kerror: [m[Kcannot ‘[01m[Kdynamic_cast[m[K’ ‘[01m[Kboost::statechart::detail::state_cast_impl_pointer_target::deref_if_necessary<boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy> >(pCurrentState)[m[K’ (of type ‘[01m[Kconst class boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy>*[m[K’) to type ‘[01m[Kstruct hotel_smacc2::StInspectStains*[m[K’ (conversion casts away constness)
+  304 |             Target result = [01;31m[Kdynamic_cast< Target >([m[K
+      |                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+  305 | [01;31m[K              impl::deref_if_necessary( pCurrentState ) )[m[K;
+      |               [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+/usr/include/boost/statechart/state_machine.hpp: In instantiation of ‘[01m[KTarget boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::[01;32m[Kstate_cast[m[K() const [35m[K[with Target = hotel_smacc2::StCleanStain*; MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator][m[K[m[K’:
+[01m[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:215:70:[m[K   required from here
+  215 |  else if (auto * s = [01;36m[Ksm.state_cast<hotel_smacc2::StCleanStain *>()[m[K) {
+      |                      [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[01m[K/usr/include/boost/statechart/state_machine.hpp:304:29:[m[K [01;31m[Kerror: [m[Kcannot ‘[01m[Kdynamic_cast[m[K’ ‘[01m[Kboost::statechart::detail::state_cast_impl_pointer_target::deref_if_necessary<boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy> >(pCurrentState)[m[K’ (of type ‘[01m[Kconst class boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy>*[m[K’) to type ‘[01m[Kstruct hotel_smacc2::StCleanStain*[m[K’ (conversion casts away constness)
+  304 |             Target result = [01;31m[Kdynamic_cast< Target >([m[K
+      |                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+  305 | [01;31m[K              impl::deref_if_necessary( pCurrentState ) )[m[K;
+      |               [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+/usr/include/boost/statechart/state_machine.hpp: In instantiation of ‘[01m[KTarget boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::[01;32m[Kstate_cast[m[K() const [35m[K[with Target = hotel_smacc2::StReplaceLinen*; MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator][m[K[m[K’:
+[01m[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:217:72:[m[K   required from here
+  217 | lse if (auto * s = [01;36m[Ksm.state_cast<hotel_smacc2::StReplaceLinen *>()[m[K) {
+      |                    [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[01m[K/usr/include/boost/statechart/state_machine.hpp:304:29:[m[K [01;31m[Kerror: [m[Kcannot ‘[01m[Kdynamic_cast[m[K’ ‘[01m[Kboost::statechart::detail::state_cast_impl_pointer_target::deref_if_necessary<boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy> >(pCurrentState)[m[K’ (of type ‘[01m[Kconst class boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy>*[m[K’) to type ‘[01m[Kstruct hotel_smacc2::StReplaceLinen*[m[K’ (conversion casts away constness)
+  304 |             Target result = [01;31m[Kdynamic_cast< Target >([m[K
+      |                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+  305 | [01;31m[K              impl::deref_if_necessary( pCurrentState ) )[m[K;
+      |               [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+/usr/include/boost/statechart/state_machine.hpp: In instantiation of ‘[01m[KTarget boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::[01;32m[Kstate_cast[m[K() const [35m[K[with Target = hotel_smacc2::StReplaceBlanket*; MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator][m[K[m[K’:
+[01m[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:219:74:[m[K   required from here
+  219 | e if (auto * s = [01;36m[Ksm.state_cast<hotel_smacc2::StReplaceBlanket *>()[m[K) {
+      |                  [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[01m[K/usr/include/boost/statechart/state_machine.hpp:304:29:[m[K [01;31m[Kerror: [m[Kcannot ‘[01m[Kdynamic_cast[m[K’ ‘[01m[Kboost::statechart::detail::state_cast_impl_pointer_target::deref_if_necessary<boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy> >(pCurrentState)[m[K’ (of type ‘[01m[Kconst class boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy>*[m[K’) to type ‘[01m[Kstruct hotel_smacc2::StReplaceBlanket*[m[K’ (conversion casts away constness)
+  304 |             Target result = [01;31m[Kdynamic_cast< Target >([m[K
+      |                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+  305 | [01;31m[K              impl::deref_if_necessary( pCurrentState ) )[m[K;
+      |               [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+/usr/include/boost/statechart/state_machine.hpp: In instantiation of ‘[01m[KTarget boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::[01;32m[Kstate_cast[m[K() const [35m[K[with Target = hotel_smacc2::StCompleted*; MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator][m[K[m[K’:
+[01m[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:221:69:[m[K   required from here
+  221 | } else if (auto * s = [01;36m[Ksm.state_cast<hotel_smacc2::StCompleted *>()[m[K) {
+      |                       [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[01m[K/usr/include/boost/statechart/state_machine.hpp:304:29:[m[K [01;31m[Kerror: [m[Kcannot ‘[01m[Kdynamic_cast[m[K’ ‘[01m[Kboost::statechart::detail::state_cast_impl_pointer_target::deref_if_necessary<boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy> >(pCurrentState)[m[K’ (of type ‘[01m[Kconst class boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy>*[m[K’) to type ‘[01m[Kstruct hotel_smacc2::StCompleted*[m[K’ (conversion casts away constness)
+  304 |             Target result = [01;31m[Kdynamic_cast< Target >([m[K
+      |                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+  305 | [01;31m[K              impl::deref_if_necessary( pCurrentState ) )[m[K;
+      |               [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+/usr/include/boost/statechart/state_machine.hpp: In instantiation of ‘[01m[KTarget boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::[01;32m[Kstate_cast[m[K() const [35m[K[with Target = hotel_smacc2::StManualEscalation*; MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator][m[K[m[K’:
+[01m[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:223:76:[m[K   required from here
+  223 | if (auto * s = [01;36m[Ksm.state_cast<hotel_smacc2::StManualEscalation *>()[m[K) {
+      |                [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[01m[K/usr/include/boost/statechart/state_machine.hpp:304:29:[m[K [01;31m[Kerror: [m[Kcannot ‘[01m[Kdynamic_cast[m[K’ ‘[01m[Kboost::statechart::detail::state_cast_impl_pointer_target::deref_if_necessary<boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy> >(pCurrentState)[m[K’ (of type ‘[01m[Kconst class boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy>*[m[K’) to type ‘[01m[Kstruct hotel_smacc2::StManualEscalation*[m[K’ (conversion casts away constness)
+  304 |             Target result = [01;31m[Kdynamic_cast< Target >([m[K
+      |                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+  305 | [01;31m[K              impl::deref_if_necessary( pCurrentState ) )[m[K;
+      |               [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/hotel_fsm_smacc2.dir/build.make:79: CMakeFiles/hotel_fsm_smacc2.dir/src/hotel_fsm_smacc2.cpp.o] Помилка 1
+gmake[1]: *** [CMakeFiles/Makefile2:159: CMakeFiles/hotel_fsm_smacc2.dir/all] Помилка 2
+gmake[1]: *** Очікування завершення завдань...
+[ 66%] [1m[32mLinking CXX executable p_controller_sim[0m
+[ 66%] Built target p_controller_sim
+[ 83%] [1m[32mLinking CXX executable hotel_bt[0m
+[ 83%] Built target hotel_bt
+gmake: *** [Makefile:146: all] Помилка 2

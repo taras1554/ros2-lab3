@@ -1,0 +1,38 @@
+[ 33%] Built target p_controller_sim
+[ 50%] [32mBuilding CXX object CMakeFiles/hotel_fsm_smacc2.dir/src/hotel_fsm_smacc2.cpp.o[0m
+[ 83%] Built target hotel_bt
+[100%] [1m[32mLinking CXX executable hotel_fsm_smacc2[0m
+[100%] Built target hotel_fsm_smacc2
+-- Install configuration: ""
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/hotel_fsm_smacc2
+-- Set non-toolchain portion of runtime path of "/home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/hotel_fsm_smacc2" to ""
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/hotel_bt
+-- Set non-toolchain portion of runtime path of "/home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/hotel_bt" to ""
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/p_controller_sim
+-- Set non-toolchain portion of runtime path of "/home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/p_controller_sim" to ""
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/trees
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/trees/hotel_cleaning.xml
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/urdf
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/urdf/single_joint_robot.urdf
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/config
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/config/controllers.yaml
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/launch
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/launch/ros2_control_demo.launch.py
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/scripts
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/scripts/plot_results.py
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/ament_index/resource_index/package_run_dependencies/lab3_pkg
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/ament_index/resource_index/parent_prefix_path/lab3_pkg
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/environment/ament_prefix_path.sh
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/environment/ament_prefix_path.dsv
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/environment/path.sh
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/environment/path.dsv
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.bash
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.fish
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.sh
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.zsh
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.dsv
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/package.dsv
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/ament_index/resource_index/packages/lab3_pkg
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/cmake/lab3_pkgConfig.cmake
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/cmake/lab3_pkgConfig-version.cmake
+-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/package.xml

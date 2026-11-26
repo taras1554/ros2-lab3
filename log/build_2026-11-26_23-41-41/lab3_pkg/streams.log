@@ -1,0 +1,42 @@
+[0.022s] Invoking command in '/home/taras/ros2_lab3/build/lab3_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/taras/ros2_lab3/build/lab3_pkg -- -j4 -l4
+[0.122s] [ 33%] Built target p_controller_sim
+[0.126s] [ 50%] [32mBuilding CXX object CMakeFiles/hotel_fsm_smacc2.dir/src/hotel_fsm_smacc2.cpp.o[0m
+[0.127s] [ 83%] Built target hotel_bt
+[6.635s] [100%] [1m[32mLinking CXX executable hotel_fsm_smacc2[0m
+[6.812s] [100%] Built target hotel_fsm_smacc2
+[6.828s] Invoked command in '/home/taras/ros2_lab3/build/lab3_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/taras/ros2_lab3/build/lab3_pkg -- -j4 -l4
+[6.843s] Invoking command in '/home/taras/ros2_lab3/build/lab3_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/taras/ros2_lab3/build/lab3_pkg
+[6.853s] -- Install configuration: ""
+[6.853s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/hotel_fsm_smacc2
+[6.854s] -- Set non-toolchain portion of runtime path of "/home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/hotel_fsm_smacc2" to ""
+[6.855s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/hotel_bt
+[6.856s] -- Set non-toolchain portion of runtime path of "/home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/hotel_bt" to ""
+[6.856s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/p_controller_sim
+[6.859s] -- Set non-toolchain portion of runtime path of "/home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/p_controller_sim" to ""
+[6.859s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/trees
+[6.859s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/trees/hotel_cleaning.xml
+[6.859s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/urdf
+[6.859s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/urdf/single_joint_robot.urdf
+[6.860s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/config
+[6.860s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/config/controllers.yaml
+[6.860s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/launch
+[6.861s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/launch/ros2_control_demo.launch.py
+[6.862s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/scripts
+[6.862s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/scripts/plot_results.py
+[6.863s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/ament_index/resource_index/package_run_dependencies/lab3_pkg
+[6.863s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/ament_index/resource_index/parent_prefix_path/lab3_pkg
+[6.863s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/environment/ament_prefix_path.sh
+[6.863s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/environment/ament_prefix_path.dsv
+[6.864s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/environment/path.sh
+[6.864s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/environment/path.dsv
+[6.865s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.bash
+[6.865s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.fish
+[6.865s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.sh
+[6.865s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.zsh
+[6.866s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.dsv
+[6.866s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/package.dsv
+[6.866s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/ament_index/resource_index/packages/lab3_pkg
+[6.866s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/cmake/lab3_pkgConfig.cmake
+[6.866s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/cmake/lab3_pkgConfig-version.cmake
+[6.866s] -- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/package.xml
+[6.869s] Invoked command in '/home/taras/ros2_lab3/build/lab3_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/taras/ros2_lab3/build/lab3_pkg

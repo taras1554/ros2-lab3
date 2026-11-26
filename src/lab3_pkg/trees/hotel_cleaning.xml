@@ -1,0 +1,20 @@
+<root BTCPP_format="4" main_tree_to_execute="HotelRoomCleaning">
+  <BehaviorTree ID="HotelRoomCleaning">
+    <Fallback name="MissionWithFallback">
+      <Sequence name="CleaningPipeline">
+        <CheckPillowsAndSheets name="CheckSupplies"
+                               has_pillows="{has_pillows}"
+                               has_sheets="{has_sheets}" />
+        <Fallback name="EnsureBedClean">
+          <IsBedClean name="CheckStains" />
+          <RetryUntilSuccessful num_attempts="3" name="RetryCleanStain">
+            <CleanStain name="CleanBedStain" />
+          </RetryUntilSuccessful>
+        </Fallback>
+        <ReplaceLinen name="ChangeLinen" season="{season}" />
+        <ReplaceBlanket name="ChangeBlanket" season="{season}" />
+      </Sequence>
+      <NotifyStaff name="EscalateToStaff" />
+    </Fallback>
+  </BehaviorTree>
+</root>

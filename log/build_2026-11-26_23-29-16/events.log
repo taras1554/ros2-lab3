@@ -1,0 +1,263 @@
+[0.000000] (-) TimerEvent: {}
+[0.001082] (lab3_pkg) JobQueued: {'identifier': 'lab3_pkg', 'dependencies': OrderedDict()}
+[0.001270] (lab3_pkg) JobStarted: {'identifier': 'lab3_pkg'}
+[0.015811] (lab3_pkg) JobProgress: {'identifier': 'lab3_pkg', 'progress': 'cmake'}
+[0.016358] (lab3_pkg) Command: {'cmd': ['/usr/bin/cmake', '/home/taras/ros2_lab3/src/lab3_pkg', '-DCMAKE_INSTALL_PREFIX=/home/taras/ros2_lab3/install/lab3_pkg'], 'cwd': '/home/taras/ros2_lab3/build/lab3_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'uk:en', 'USER': 'taras', 'LC_TIME': 'uk_UA.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/lyrical/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/opt/sdformat_vendor/lib:/opt/ros/lyrical/opt/gz_tools_vendor/lib:/home/taras/ros2_lab2/install/lab2_pkg/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/taras', 'OLDPWD': '/home/taras/ros2_lab2', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'uk_UA.UTF-8', 'MANAGERPID': '3237', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '3274', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=36089f5da203ac55c1b33d9f6b088e56', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/taras/ros2_lab2/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'taras', 'MANAGERPIDFDID': '9047', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'taras', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/opt/ros/lyrical/opt/gz_tools_vendor/bin:/opt/ros/lyrical/bin:/home/taras/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': '31020a8abdbd4d71ab3d211f005c0f83', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': '1c0a9183899d65f7682bd21b6aaa6bf2', 'LC_ADDRESS': 'uk_UA.UTF-8', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'uk_UA.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'uk_UA.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.PN24Y3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/taras/ros2_lab2/install/lab2_pkg:/opt/ros/lyrical', 'SHELL': '/bin/bash', 'LC_NAME': 'uk_UA.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'uk_UA.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'uk_UA.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/taras/ros2_lab3/build/lab3_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=36089f5da203ac55c1b33d9f6b088e56', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/opt/ros/lyrical/opt/sdformat_vendor/lib/python:/home/taras/ros2_lab2/install/lab2_pkg/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'LC_NUMERIC': 'uk_UA.UTF-8', 'LC_PAPER': 'uk_UA.UTF-8', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/home/taras/ros2_lab2/install/lab2_pkg:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical'}), 'shell': False}
+[0.074327] (lab3_pkg) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):\n'}
+[0.074522] (lab3_pkg) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[0.074595] (lab3_pkg) StderrLine: {'line': b'  CMake.\n'}
+[0.074656] (lab3_pkg) StderrLine: {'line': b'\n'}
+[0.074713] (lab3_pkg) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[0.074770] (lab3_pkg) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[0.074827] (lab3_pkg) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[0.074884] (lab3_pkg) StderrLine: {'line': b'\n'}
+[0.074947] (lab3_pkg) StderrLine: {'line': b'\x1b[0m\n'}
+[0.099779] (-) TimerEvent: {}
+[0.200087] (-) TimerEvent: {}
+[0.278075] (lab3_pkg) StdoutLine: {'line': b'-- The C compiler identification is GNU 15.2.0\n'}
+[0.300189] (-) TimerEvent: {}
+[0.400475] (-) TimerEvent: {}
+[0.474928] (lab3_pkg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 15.2.0\n'}
+[0.498096] (lab3_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.500573] (-) TimerEvent: {}
+[0.600863] (-) TimerEvent: {}
+[0.627321] (lab3_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.648079] (lab3_pkg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.648668] (lab3_pkg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.649831] (lab3_pkg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.671337] (lab3_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.700968] (-) TimerEvent: {}
+[0.790321] (lab3_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.801061] (-) TimerEvent: {}
+[0.812885] (lab3_pkg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.813346] (lab3_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.814396] (lab3_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.846521] (lab3_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)\n'}
+[0.901600] (-) TimerEvent: {}
+[1.001905] (-) TimerEvent: {}
+[1.102186] (-) TimerEvent: {}
+[1.202481] (-) TimerEvent: {}
+[1.288356] (lab3_pkg) StdoutLine: {'line': b'-- Found rclcpp: 32.0.3 (/opt/ros/lyrical/share/rclcpp/cmake)\n'}
+[1.302569] (-) TimerEvent: {}
+[1.375469] (lab3_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)\n'}
+[1.404286] (lab3_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)\n'}
+[1.404503] (-) TimerEvent: {}
+[1.446278] (lab3_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.476451] (lab3_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.504597] (-) TimerEvent: {}
+[1.604822] (-) TimerEvent: {}
+[1.615392] (lab3_pkg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.10.2 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)\n'}
+[1.622135] (lab3_pkg) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 9.4.10 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.687125] (lab3_pkg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.704940] (-) TimerEvent: {}
+[1.805183] (-) TimerEvent: {}
+[1.827737] (lab3_pkg) StdoutLine: {'line': b'-- Found std_msgs: 5.9.3 (/opt/ros/lyrical/share/std_msgs/cmake)\n'}
+[1.856050] (lab3_pkg) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:14 (find_package):\n'}
+[1.856246] (lab3_pkg) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.856352] (lab3_pkg) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.856450] (lab3_pkg) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.856541] (lab3_pkg) StderrLine: {'line': b'\n'}
+[1.856640] (lab3_pkg) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.856738] (lab3_pkg) StderrLine: {'line': b'\x1b[0m\n'}
+[1.878113] (lab3_pkg) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.90.0/BoostConfig.cmake (found version "1.90.0")\n'}
+[1.883000] (lab3_pkg) StdoutLine: {'line': b'-- Found behaviortree_cpp: 4.10.0 (/opt/ros/lyrical/share/behaviortree_cpp/cmake)\n'}
+[1.905302] (-) TimerEvent: {}
+[2.005562] (-) TimerEvent: {}
+[2.014167] (lab3_pkg) StdoutLine: {'line': b'-- Configuring done (1.9s)\n'}
+[2.051203] (lab3_pkg) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[2.097759] (lab3_pkg) StdoutLine: {'line': b'-- Build files have been written to: /home/taras/ros2_lab3/build/lab3_pkg\n'}
+[2.106546] (-) TimerEvent: {}
+[2.109640] (lab3_pkg) CommandEnded: {'returncode': 0}
+[2.110675] (lab3_pkg) JobProgress: {'identifier': 'lab3_pkg', 'progress': 'build'}
+[2.110813] (lab3_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/taras/ros2_lab3/build/lab3_pkg', '--', '-j4', '-l4'], 'cwd': '/home/taras/ros2_lab3/build/lab3_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'uk:en', 'USER': 'taras', 'LC_TIME': 'uk_UA.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/lyrical/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/opt/sdformat_vendor/lib:/opt/ros/lyrical/opt/gz_tools_vendor/lib:/home/taras/ros2_lab2/install/lab2_pkg/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/taras', 'OLDPWD': '/home/taras/ros2_lab2', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'uk_UA.UTF-8', 'MANAGERPID': '3237', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '3274', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=36089f5da203ac55c1b33d9f6b088e56', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/taras/ros2_lab2/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'taras', 'MANAGERPIDFDID': '9047', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'taras', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/opt/ros/lyrical/opt/gz_tools_vendor/bin:/opt/ros/lyrical/bin:/home/taras/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': '31020a8abdbd4d71ab3d211f005c0f83', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': '1c0a9183899d65f7682bd21b6aaa6bf2', 'LC_ADDRESS': 'uk_UA.UTF-8', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'uk_UA.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'uk_UA.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.PN24Y3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/taras/ros2_lab2/install/lab2_pkg:/opt/ros/lyrical', 'SHELL': '/bin/bash', 'LC_NAME': 'uk_UA.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'uk_UA.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'uk_UA.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/taras/ros2_lab3/build/lab3_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=36089f5da203ac55c1b33d9f6b088e56', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/opt/ros/lyrical/opt/sdformat_vendor/lib/python:/home/taras/ros2_lab2/install/lab2_pkg/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'LC_NUMERIC': 'uk_UA.UTF-8', 'LC_PAPER': 'uk_UA.UTF-8', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/home/taras/ros2_lab2/install/lab2_pkg:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical'}), 'shell': False}
+[2.178329] (lab3_pkg) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/hotel_fsm_smacc2.dir/src/hotel_fsm_smacc2.cpp.o\x1b[0m\n'}
+[2.178577] (lab3_pkg) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/p_controller_sim.dir/src/p_controller_sim.cpp.o\x1b[0m\n'}
+[2.180712] (lab3_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/hotel_bt.dir/src/hotel_bt.cpp.o\x1b[0m\n'}
+[2.206657] (-) TimerEvent: {}
+[2.306968] (-) TimerEvent: {}
+[2.407260] (-) TimerEvent: {}
+[2.507578] (-) TimerEvent: {}
+[2.607880] (-) TimerEvent: {}
+[2.711732] (-) TimerEvent: {}
+[2.812070] (-) TimerEvent: {}
+[2.913202] (-) TimerEvent: {}
+[3.013531] (-) TimerEvent: {}
+[3.113840] (-) TimerEvent: {}
+[3.214148] (-) TimerEvent: {}
+[3.314417] (-) TimerEvent: {}
+[3.414731] (-) TimerEvent: {}
+[3.520593] (-) TimerEvent: {}
+[3.621156] (-) TimerEvent: {}
+[3.721487] (-) TimerEvent: {}
+[3.821924] (-) TimerEvent: {}
+[3.922225] (-) TimerEvent: {}
+[4.022922] (-) TimerEvent: {}
+[4.124333] (-) TimerEvent: {}
+[4.225077] (-) TimerEvent: {}
+[4.326205] (-) TimerEvent: {}
+[4.426548] (-) TimerEvent: {}
+[4.526862] (-) TimerEvent: {}
+[4.627195] (-) TimerEvent: {}
+[4.728214] (-) TimerEvent: {}
+[4.830214] (-) TimerEvent: {}
+[4.930658] (-) TimerEvent: {}
+[5.030971] (-) TimerEvent: {}
+[5.131290] (-) TimerEvent: {}
+[5.231594] (-) TimerEvent: {}
+[5.331904] (-) TimerEvent: {}
+[5.432206] (-) TimerEvent: {}
+[5.532696] (-) TimerEvent: {}
+[5.633226] (-) TimerEvent: {}
+[5.736309] (-) TimerEvent: {}
+[5.837013] (-) TimerEvent: {}
+[5.938203] (-) TimerEvent: {}
+[6.038718] (-) TimerEvent: {}
+[6.139026] (-) TimerEvent: {}
+[6.239931] (-) TimerEvent: {}
+[6.340208] (-) TimerEvent: {}
+[6.440504] (-) TimerEvent: {}
+[6.542201] (-) TimerEvent: {}
+[6.642524] (-) TimerEvent: {}
+[6.742848] (-) TimerEvent: {}
+[6.843123] (-) TimerEvent: {}
+[6.943446] (-) TimerEvent: {}
+[7.043757] (-) TimerEvent: {}
+[7.144293] (-) TimerEvent: {}
+[7.245349] (-) TimerEvent: {}
+[7.346198] (-) TimerEvent: {}
+[7.447200] (-) TimerEvent: {}
+[7.547503] (-) TimerEvent: {}
+[7.647760] (-) TimerEvent: {}
+[7.748020] (-) TimerEvent: {}
+[7.849200] (-) TimerEvent: {}
+[7.875403] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[01;32m\x1b[K main\x1b[m\x1b[K(int, char**)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[7.885378] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:226:29:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::\x1b[01;32m\x1b[Kprocess_queued_events\x1b[m\x1b[K() \x1b[35m\x1b[K[with MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[7.885892] (lab3_pkg) StderrLine: {'line': b'  226 |     \x1b[01;31m\x1b[Ksm.process_queued_events()\x1b[m\x1b[K;\n'}
+[7.886012] (lab3_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[7.886121] (lab3_pkg) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:9\x1b[m\x1b[K:\n'}
+[7.886266] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/boost/statechart/state_machine.hpp:903:10:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[7.886408] (lab3_pkg) StderrLine: {'line': b'  903 |     void \x1b[01;36m\x1b[Kprocess_queued_events\x1b[m\x1b[K()\n'}
+[7.886530] (lab3_pkg) StderrLine: {'line': b'      |          \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.949313] (-) TimerEvent: {}
+[8.049610] (-) TimerEvent: {}
+[8.149926] (-) TimerEvent: {}
+[8.206193] (lab3_pkg) StderrLine: {'line': b'/usr/include/boost/statechart/state_machine.hpp: In instantiation of \xe2\x80\x98\x1b[01m\x1b[KTarget boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::\x1b[01;32m\x1b[Kstate_cast\x1b[m\x1b[K() const \x1b[35m\x1b[K[with Target = hotel_smacc2::StCheckSupplies*; MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.206509] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:211:66:\x1b[m\x1b[K   required from here\n'}
+[8.207389] (lab3_pkg) StderrLine: {'line': b'  211 |    if (auto * s = \x1b[01;36m\x1b[Ksm.state_cast<hotel_smacc2::StCheckSupplies *>()\x1b[m\x1b[K) {\n'}
+[8.207544] (lab3_pkg) StderrLine: {'line': b'      |                   \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[8.207681] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/boost/statechart/state_machine.hpp:304:29:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kcannot \xe2\x80\x98\x1b[01m\x1b[Kdynamic_cast\x1b[m\x1b[K\xe2\x80\x99 \xe2\x80\x98\x1b[01m\x1b[Kboost::statechart::detail::state_cast_impl_pointer_target::deref_if_necessary<boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy> >(pCurrentState)\x1b[m\x1b[K\xe2\x80\x99 (of type \xe2\x80\x98\x1b[01m\x1b[Kconst class boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy>*\x1b[m\x1b[K\xe2\x80\x99) to type \xe2\x80\x98\x1b[01m\x1b[Kstruct hotel_smacc2::StCheckSupplies*\x1b[m\x1b[K\xe2\x80\x99 (conversion casts away constness)\n'}
+[8.207830] (lab3_pkg) StderrLine: {'line': b'  304 |             Target result = \x1b[01;31m\x1b[Kdynamic_cast< Target >(\x1b[m\x1b[K\n'}
+[8.207961] (lab3_pkg) StderrLine: {'line': b'      |                             \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.208103] (lab3_pkg) StderrLine: {'line': b'  305 | \x1b[01;31m\x1b[K              impl::deref_if_necessary( pCurrentState ) )\x1b[m\x1b[K;\n'}
+[8.208855] (lab3_pkg) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.209018] (lab3_pkg) StderrLine: {'line': b'/usr/include/boost/statechart/state_machine.hpp: In instantiation of \xe2\x80\x98\x1b[01m\x1b[KTarget boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::\x1b[01;32m\x1b[Kstate_cast\x1b[m\x1b[K() const \x1b[35m\x1b[K[with Target = hotel_smacc2::StInspectStains*; MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.209161] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:213:73:\x1b[m\x1b[K   required from here\n'}
+[8.209309] (lab3_pkg) StderrLine: {'line': b'  213 | se if (auto * s = \x1b[01;36m\x1b[Ksm.state_cast<hotel_smacc2::StInspectStains *>()\x1b[m\x1b[K) {\n'}
+[8.209437] (lab3_pkg) StderrLine: {'line': b'      |                   \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[8.209581] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/boost/statechart/state_machine.hpp:304:29:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kcannot \xe2\x80\x98\x1b[01m\x1b[Kdynamic_cast\x1b[m\x1b[K\xe2\x80\x99 \xe2\x80\x98\x1b[01m\x1b[Kboost::statechart::detail::state_cast_impl_pointer_target::deref_if_necessary<boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy> >(pCurrentState)\x1b[m\x1b[K\xe2\x80\x99 (of type \xe2\x80\x98\x1b[01m\x1b[Kconst class boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy>*\x1b[m\x1b[K\xe2\x80\x99) to type \xe2\x80\x98\x1b[01m\x1b[Kstruct hotel_smacc2::StInspectStains*\x1b[m\x1b[K\xe2\x80\x99 (conversion casts away constness)\n'}
+[8.209728] (lab3_pkg) StderrLine: {'line': b'  304 |             Target result = \x1b[01;31m\x1b[Kdynamic_cast< Target >(\x1b[m\x1b[K\n'}
+[8.209847] (lab3_pkg) StderrLine: {'line': b'      |                             \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.209965] (lab3_pkg) StderrLine: {'line': b'  305 | \x1b[01;31m\x1b[K              impl::deref_if_necessary( pCurrentState ) )\x1b[m\x1b[K;\n'}
+[8.210092] (lab3_pkg) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.210234] (lab3_pkg) StderrLine: {'line': b'/usr/include/boost/statechart/state_machine.hpp: In instantiation of \xe2\x80\x98\x1b[01m\x1b[KTarget boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::\x1b[01;32m\x1b[Kstate_cast\x1b[m\x1b[K() const \x1b[35m\x1b[K[with Target = hotel_smacc2::StCleanStain*; MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.210366] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:215:70:\x1b[m\x1b[K   required from here\n'}
+[8.210481] (lab3_pkg) StderrLine: {'line': b'  215 |  else if (auto * s = \x1b[01;36m\x1b[Ksm.state_cast<hotel_smacc2::StCleanStain *>()\x1b[m\x1b[K) {\n'}
+[8.210611] (lab3_pkg) StderrLine: {'line': b'      |                      \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[8.210743] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/boost/statechart/state_machine.hpp:304:29:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kcannot \xe2\x80\x98\x1b[01m\x1b[Kdynamic_cast\x1b[m\x1b[K\xe2\x80\x99 \xe2\x80\x98\x1b[01m\x1b[Kboost::statechart::detail::state_cast_impl_pointer_target::deref_if_necessary<boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy> >(pCurrentState)\x1b[m\x1b[K\xe2\x80\x99 (of type \xe2\x80\x98\x1b[01m\x1b[Kconst class boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy>*\x1b[m\x1b[K\xe2\x80\x99) to type \xe2\x80\x98\x1b[01m\x1b[Kstruct hotel_smacc2::StCleanStain*\x1b[m\x1b[K\xe2\x80\x99 (conversion casts away constness)\n'}
+[8.210895] (lab3_pkg) StderrLine: {'line': b'  304 |             Target result = \x1b[01;31m\x1b[Kdynamic_cast< Target >(\x1b[m\x1b[K\n'}
+[8.211013] (lab3_pkg) StderrLine: {'line': b'      |                             \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.211132] (lab3_pkg) StderrLine: {'line': b'  305 | \x1b[01;31m\x1b[K              impl::deref_if_necessary( pCurrentState ) )\x1b[m\x1b[K;\n'}
+[8.211285] (lab3_pkg) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.211411] (lab3_pkg) StderrLine: {'line': b'/usr/include/boost/statechart/state_machine.hpp: In instantiation of \xe2\x80\x98\x1b[01m\x1b[KTarget boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::\x1b[01;32m\x1b[Kstate_cast\x1b[m\x1b[K() const \x1b[35m\x1b[K[with Target = hotel_smacc2::StReplaceLinen*; MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.211636] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:217:72:\x1b[m\x1b[K   required from here\n'}
+[8.211763] (lab3_pkg) StderrLine: {'line': b'  217 | lse if (auto * s = \x1b[01;36m\x1b[Ksm.state_cast<hotel_smacc2::StReplaceLinen *>()\x1b[m\x1b[K) {\n'}
+[8.211880] (lab3_pkg) StderrLine: {'line': b'      |                    \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[8.211999] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/boost/statechart/state_machine.hpp:304:29:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kcannot \xe2\x80\x98\x1b[01m\x1b[Kdynamic_cast\x1b[m\x1b[K\xe2\x80\x99 \xe2\x80\x98\x1b[01m\x1b[Kboost::statechart::detail::state_cast_impl_pointer_target::deref_if_necessary<boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy> >(pCurrentState)\x1b[m\x1b[K\xe2\x80\x99 (of type \xe2\x80\x98\x1b[01m\x1b[Kconst class boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy>*\x1b[m\x1b[K\xe2\x80\x99) to type \xe2\x80\x98\x1b[01m\x1b[Kstruct hotel_smacc2::StReplaceLinen*\x1b[m\x1b[K\xe2\x80\x99 (conversion casts away constness)\n'}
+[8.212147] (lab3_pkg) StderrLine: {'line': b'  304 |             Target result = \x1b[01;31m\x1b[Kdynamic_cast< Target >(\x1b[m\x1b[K\n'}
+[8.212263] (lab3_pkg) StderrLine: {'line': b'      |                             \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.212367] (lab3_pkg) StderrLine: {'line': b'  305 | \x1b[01;31m\x1b[K              impl::deref_if_necessary( pCurrentState ) )\x1b[m\x1b[K;\n'}
+[8.212474] (lab3_pkg) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.212585] (lab3_pkg) StderrLine: {'line': b'/usr/include/boost/statechart/state_machine.hpp: In instantiation of \xe2\x80\x98\x1b[01m\x1b[KTarget boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::\x1b[01;32m\x1b[Kstate_cast\x1b[m\x1b[K() const \x1b[35m\x1b[K[with Target = hotel_smacc2::StReplaceBlanket*; MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.212709] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:219:74:\x1b[m\x1b[K   required from here\n'}
+[8.212814] (lab3_pkg) StderrLine: {'line': b'  219 | e if (auto * s = \x1b[01;36m\x1b[Ksm.state_cast<hotel_smacc2::StReplaceBlanket *>()\x1b[m\x1b[K) {\n'}
+[8.212918] (lab3_pkg) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[8.213022] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/boost/statechart/state_machine.hpp:304:29:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kcannot \xe2\x80\x98\x1b[01m\x1b[Kdynamic_cast\x1b[m\x1b[K\xe2\x80\x99 \xe2\x80\x98\x1b[01m\x1b[Kboost::statechart::detail::state_cast_impl_pointer_target::deref_if_necessary<boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy> >(pCurrentState)\x1b[m\x1b[K\xe2\x80\x99 (of type \xe2\x80\x98\x1b[01m\x1b[Kconst class boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy>*\x1b[m\x1b[K\xe2\x80\x99) to type \xe2\x80\x98\x1b[01m\x1b[Kstruct hotel_smacc2::StReplaceBlanket*\x1b[m\x1b[K\xe2\x80\x99 (conversion casts away constness)\n'}
+[8.213150] (lab3_pkg) StderrLine: {'line': b'  304 |             Target result = \x1b[01;31m\x1b[Kdynamic_cast< Target >(\x1b[m\x1b[K\n'}
+[8.213267] (lab3_pkg) StderrLine: {'line': b'      |                             \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.213375] (lab3_pkg) StderrLine: {'line': b'  305 | \x1b[01;31m\x1b[K              impl::deref_if_necessary( pCurrentState ) )\x1b[m\x1b[K;\n'}
+[8.213481] (lab3_pkg) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.213587] (lab3_pkg) StderrLine: {'line': b'/usr/include/boost/statechart/state_machine.hpp: In instantiation of \xe2\x80\x98\x1b[01m\x1b[KTarget boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::\x1b[01;32m\x1b[Kstate_cast\x1b[m\x1b[K() const \x1b[35m\x1b[K[with Target = hotel_smacc2::StCompleted*; MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.213700] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:221:69:\x1b[m\x1b[K   required from here\n'}
+[8.213804] (lab3_pkg) StderrLine: {'line': b'  221 | } else if (auto * s = \x1b[01;36m\x1b[Ksm.state_cast<hotel_smacc2::StCompleted *>()\x1b[m\x1b[K) {\n'}
+[8.213908] (lab3_pkg) StderrLine: {'line': b'      |                       \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[8.214007] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/boost/statechart/state_machine.hpp:304:29:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kcannot \xe2\x80\x98\x1b[01m\x1b[Kdynamic_cast\x1b[m\x1b[K\xe2\x80\x99 \xe2\x80\x98\x1b[01m\x1b[Kboost::statechart::detail::state_cast_impl_pointer_target::deref_if_necessary<boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy> >(pCurrentState)\x1b[m\x1b[K\xe2\x80\x99 (of type \xe2\x80\x98\x1b[01m\x1b[Kconst class boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy>*\x1b[m\x1b[K\xe2\x80\x99) to type \xe2\x80\x98\x1b[01m\x1b[Kstruct hotel_smacc2::StCompleted*\x1b[m\x1b[K\xe2\x80\x99 (conversion casts away constness)\n'}
+[8.214135] (lab3_pkg) StderrLine: {'line': b'  304 |             Target result = \x1b[01;31m\x1b[Kdynamic_cast< Target >(\x1b[m\x1b[K\n'}
+[8.214281] (lab3_pkg) StderrLine: {'line': b'      |                             \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.214382] (lab3_pkg) StderrLine: {'line': b'  305 | \x1b[01;31m\x1b[K              impl::deref_if_necessary( pCurrentState ) )\x1b[m\x1b[K;\n'}
+[8.214484] (lab3_pkg) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.214588] (lab3_pkg) StderrLine: {'line': b'/usr/include/boost/statechart/state_machine.hpp: In instantiation of \xe2\x80\x98\x1b[01m\x1b[KTarget boost::statechart::state_machine<MostDerived, InitialState, Allocator, ExceptionTranslator>::\x1b[01;32m\x1b[Kstate_cast\x1b[m\x1b[K() const \x1b[35m\x1b[K[with Target = hotel_smacc2::StManualEscalation*; MostDerived = hotel_smacc2::SmHotelRoomCleaning; InitialState = hotel_smacc2::StCheckSupplies; Allocator = std::allocator<boost::statechart::none>; ExceptionTranslator = boost::statechart::null_exception_translator]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.214716] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/taras/ros2_lab3/src/lab3_pkg/src/hotel_fsm_smacc2.cpp:223:76:\x1b[m\x1b[K   required from here\n'}
+[8.214820] (lab3_pkg) StderrLine: {'line': b'  223 | if (auto * s = \x1b[01;36m\x1b[Ksm.state_cast<hotel_smacc2::StManualEscalation *>()\x1b[m\x1b[K) {\n'}
+[8.214969] (lab3_pkg) StderrLine: {'line': b'      |                \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[8.215127] (lab3_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/boost/statechart/state_machine.hpp:304:29:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kcannot \xe2\x80\x98\x1b[01m\x1b[Kdynamic_cast\x1b[m\x1b[K\xe2\x80\x99 \xe2\x80\x98\x1b[01m\x1b[Kboost::statechart::detail::state_cast_impl_pointer_target::deref_if_necessary<boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy> >(pCurrentState)\x1b[m\x1b[K\xe2\x80\x99 (of type \xe2\x80\x98\x1b[01m\x1b[Kconst class boost::statechart::detail::state_base<std::allocator<boost::statechart::none>, boost::statechart::detail::rtti_policy>*\x1b[m\x1b[K\xe2\x80\x99) to type \xe2\x80\x98\x1b[01m\x1b[Kstruct hotel_smacc2::StManualEscalation*\x1b[m\x1b[K\xe2\x80\x99 (conversion casts away constness)\n'}
+[8.215296] (lab3_pkg) StderrLine: {'line': b'  304 |             Target result = \x1b[01;31m\x1b[Kdynamic_cast< Target >(\x1b[m\x1b[K\n'}
+[8.215423] (lab3_pkg) StderrLine: {'line': b'      |                             \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.215559] (lab3_pkg) StderrLine: {'line': b'  305 | \x1b[01;31m\x1b[K              impl::deref_if_necessary( pCurrentState ) )\x1b[m\x1b[K;\n'}
+[8.215694] (lab3_pkg) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.252318] (-) TimerEvent: {}
+[8.353338] (-) TimerEvent: {}
+[8.454897] (-) TimerEvent: {}
+[8.557220] (-) TimerEvent: {}
+[8.657604] (-) TimerEvent: {}
+[8.757920] (-) TimerEvent: {}
+[8.858202] (-) TimerEvent: {}
+[8.958574] (-) TimerEvent: {}
+[9.058856] (-) TimerEvent: {}
+[9.159199] (-) TimerEvent: {}
+[9.259537] (-) TimerEvent: {}
+[9.360203] (-) TimerEvent: {}
+[9.460511] (-) TimerEvent: {}
+[9.560824] (-) TimerEvent: {}
+[9.661197] (-) TimerEvent: {}
+[9.761508] (-) TimerEvent: {}
+[9.861839] (-) TimerEvent: {}
+[9.962191] (-) TimerEvent: {}
+[10.063201] (-) TimerEvent: {}
+[10.163520] (-) TimerEvent: {}
+[10.265200] (-) TimerEvent: {}
+[10.365582] (-) TimerEvent: {}
+[10.466196] (-) TimerEvent: {}
+[10.542321] (lab3_pkg) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/hotel_fsm_smacc2.dir/build.make:79: CMakeFiles/hotel_fsm_smacc2.dir/src/hotel_fsm_smacc2.cpp.o] \xd0\x9f\xd0\xbe\xd0\xbc\xd0\xb8\xd0\xbb\xd0\xba\xd0\xb0 1\n'}
+[10.542875] (lab3_pkg) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:159: CMakeFiles/hotel_fsm_smacc2.dir/all] \xd0\x9f\xd0\xbe\xd0\xbc\xd0\xb8\xd0\xbb\xd0\xba\xd0\xb0 2\n'}
+[10.543047] (lab3_pkg) StderrLine: {'line': b'gmake[1]: *** \xd0\x9e\xd1\x87\xd1\x96\xd0\xba\xd1\x83\xd0\xb2\xd0\xb0\xd0\xbd\xd0\xbd\xd1\x8f \xd0\xb7\xd0\xb0\xd0\xb2\xd0\xb5\xd1\x80\xd1\x88\xd0\xb5\xd0\xbd\xd0\xbd\xd1\x8f \xd0\xb7\xd0\xb0\xd0\xb2\xd0\xb4\xd0\xb0\xd0\xbd\xd1\x8c...\n'}
+[10.566305] (-) TimerEvent: {}
+[10.667202] (-) TimerEvent: {}
+[10.767564] (-) TimerEvent: {}
+[10.867941] (-) TimerEvent: {}
+[10.968262] (-) TimerEvent: {}
+[11.068566] (-) TimerEvent: {}
+[11.168860] (-) TimerEvent: {}
+[11.269208] (-) TimerEvent: {}
+[11.370312] (-) TimerEvent: {}
+[11.470643] (-) TimerEvent: {}
+[11.570928] (-) TimerEvent: {}
+[11.671217] (-) TimerEvent: {}
+[11.773905] (-) TimerEvent: {}
+[11.824453] (lab3_pkg) StdoutLine: {'line': b'[ 66%] \x1b[1m\x1b[32mLinking CXX executable p_controller_sim\x1b[0m\n'}
+[11.874016] (-) TimerEvent: {}
+[11.974324] (-) TimerEvent: {}
+[12.074592] (-) TimerEvent: {}
+[12.119398] (lab3_pkg) StdoutLine: {'line': b'[ 66%] Built target p_controller_sim\n'}
+[12.174717] (-) TimerEvent: {}
+[12.275005] (-) TimerEvent: {}
+[12.375221] (-) TimerEvent: {}
+[12.475503] (-) TimerEvent: {}
+[12.567927] (lab3_pkg) StdoutLine: {'line': b'[ 83%] \x1b[1m\x1b[32mLinking CXX executable hotel_bt\x1b[0m\n'}
+[12.575599] (-) TimerEvent: {}
+[12.675885] (-) TimerEvent: {}
+[12.773068] (lab3_pkg) StdoutLine: {'line': b'[ 83%] Built target hotel_bt\n'}
+[12.775961] (-) TimerEvent: {}
+[12.776957] (lab3_pkg) StderrLine: {'line': b'gmake: *** [Makefile:146: all] \xd0\x9f\xd0\xbe\xd0\xbc\xd0\xb8\xd0\xbb\xd0\xba\xd0\xb0 2\n'}
+[12.805445] (lab3_pkg) CommandEnded: {'returncode': 2}
+[12.848880] (lab3_pkg) JobEnded: {'identifier': 'lab3_pkg', 'rc': 2}
+[12.863551] (-) EventReactorShutdown: {}

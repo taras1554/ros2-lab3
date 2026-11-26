@@ -1,0 +1,118 @@
+[0.000000] (-) TimerEvent: {}
+[0.000215] (lab3_pkg) JobQueued: {'identifier': 'lab3_pkg', 'dependencies': OrderedDict()}
+[0.000691] (lab3_pkg) JobStarted: {'identifier': 'lab3_pkg'}
+[0.019409] (lab3_pkg) JobProgress: {'identifier': 'lab3_pkg', 'progress': 'cmake'}
+[0.021225] (lab3_pkg) JobProgress: {'identifier': 'lab3_pkg', 'progress': 'build'}
+[0.021302] (lab3_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/taras/ros2_lab3/build/lab3_pkg', '--', '-j4', '-l4'], 'cwd': '/home/taras/ros2_lab3/build/lab3_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'uk:en', 'USER': 'taras', 'LC_TIME': 'uk_UA.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/lyrical/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/opt/sdformat_vendor/lib:/opt/ros/lyrical/opt/gz_tools_vendor/lib:/home/taras/ros2_lab2/install/lab2_pkg/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/taras', 'OLDPWD': '/home/taras/ros2_lab3', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'uk_UA.UTF-8', 'MANAGERPID': '3237', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '3274', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=36089f5da203ac55c1b33d9f6b088e56', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/taras/ros2_lab2/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'taras', 'MANAGERPIDFDID': '9047', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'taras', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/opt/ros/lyrical/opt/gz_tools_vendor/bin:/opt/ros/lyrical/bin:/home/taras/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': '31020a8abdbd4d71ab3d211f005c0f83', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': '1c0a9183899d65f7682bd21b6aaa6bf2', 'LC_ADDRESS': 'uk_UA.UTF-8', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'uk_UA.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'uk_UA.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.PN24Y3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/taras/ros2_lab2/install/lab2_pkg:/opt/ros/lyrical', 'SHELL': '/bin/bash', 'LC_NAME': 'uk_UA.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'uk_UA.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'uk_UA.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/taras/ros2_lab3/build/lab3_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=36089f5da203ac55c1b33d9f6b088e56', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/opt/ros/lyrical/opt/sdformat_vendor/lib/python:/home/taras/ros2_lab2/install/lab2_pkg/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'LC_NUMERIC': 'uk_UA.UTF-8', 'LC_PAPER': 'uk_UA.UTF-8', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/home/taras/ros2_lab2/install/lab2_pkg:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical'}), 'shell': False}
+[0.099817] (-) TimerEvent: {}
+[0.122959] (lab3_pkg) StdoutLine: {'line': b'[ 33%] Built target p_controller_sim\n'}
+[0.126593] (lab3_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/hotel_fsm_smacc2.dir/src/hotel_fsm_smacc2.cpp.o\x1b[0m\n'}
+[0.127402] (lab3_pkg) StdoutLine: {'line': b'[ 83%] Built target hotel_bt\n'}
+[0.199924] (-) TimerEvent: {}
+[0.300259] (-) TimerEvent: {}
+[0.400531] (-) TimerEvent: {}
+[0.500824] (-) TimerEvent: {}
+[0.601152] (-) TimerEvent: {}
+[0.701453] (-) TimerEvent: {}
+[0.801746] (-) TimerEvent: {}
+[0.902009] (-) TimerEvent: {}
+[1.002287] (-) TimerEvent: {}
+[1.102568] (-) TimerEvent: {}
+[1.202839] (-) TimerEvent: {}
+[1.303090] (-) TimerEvent: {}
+[1.403353] (-) TimerEvent: {}
+[1.503615] (-) TimerEvent: {}
+[1.603958] (-) TimerEvent: {}
+[1.704228] (-) TimerEvent: {}
+[1.804515] (-) TimerEvent: {}
+[1.904762] (-) TimerEvent: {}
+[2.005048] (-) TimerEvent: {}
+[2.105322] (-) TimerEvent: {}
+[2.205591] (-) TimerEvent: {}
+[2.305866] (-) TimerEvent: {}
+[2.406108] (-) TimerEvent: {}
+[2.506412] (-) TimerEvent: {}
+[2.606723] (-) TimerEvent: {}
+[2.708117] (-) TimerEvent: {}
+[2.808441] (-) TimerEvent: {}
+[2.908787] (-) TimerEvent: {}
+[3.009130] (-) TimerEvent: {}
+[3.110775] (-) TimerEvent: {}
+[3.211115] (-) TimerEvent: {}
+[3.311520] (-) TimerEvent: {}
+[3.411882] (-) TimerEvent: {}
+[3.512217] (-) TimerEvent: {}
+[3.612539] (-) TimerEvent: {}
+[3.712851] (-) TimerEvent: {}
+[3.813250] (-) TimerEvent: {}
+[3.913571] (-) TimerEvent: {}
+[4.013835] (-) TimerEvent: {}
+[4.114109] (-) TimerEvent: {}
+[4.214412] (-) TimerEvent: {}
+[4.314719] (-) TimerEvent: {}
+[4.415017] (-) TimerEvent: {}
+[4.515345] (-) TimerEvent: {}
+[4.615651] (-) TimerEvent: {}
+[4.715950] (-) TimerEvent: {}
+[4.816262] (-) TimerEvent: {}
+[4.916575] (-) TimerEvent: {}
+[5.016886] (-) TimerEvent: {}
+[5.117208] (-) TimerEvent: {}
+[5.217529] (-) TimerEvent: {}
+[5.317838] (-) TimerEvent: {}
+[5.418112] (-) TimerEvent: {}
+[5.518443] (-) TimerEvent: {}
+[5.618746] (-) TimerEvent: {}
+[5.719048] (-) TimerEvent: {}
+[5.819325] (-) TimerEvent: {}
+[5.919635] (-) TimerEvent: {}
+[6.019961] (-) TimerEvent: {}
+[6.120316] (-) TimerEvent: {}
+[6.220629] (-) TimerEvent: {}
+[6.320927] (-) TimerEvent: {}
+[6.421270] (-) TimerEvent: {}
+[6.521555] (-) TimerEvent: {}
+[6.621796] (-) TimerEvent: {}
+[6.636004] (lab3_pkg) StdoutLine: {'line': b'[100%] \x1b[1m\x1b[32mLinking CXX executable hotel_fsm_smacc2\x1b[0m\n'}
+[6.721953] (-) TimerEvent: {}
+[6.812734] (lab3_pkg) StdoutLine: {'line': b'[100%] Built target hotel_fsm_smacc2\n'}
+[6.822064] (-) TimerEvent: {}
+[6.829109] (lab3_pkg) CommandEnded: {'returncode': 0}
+[6.830629] (lab3_pkg) JobProgress: {'identifier': 'lab3_pkg', 'progress': 'install'}
+[6.843124] (lab3_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/taras/ros2_lab3/build/lab3_pkg'], 'cwd': '/home/taras/ros2_lab3/build/lab3_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'uk:en', 'USER': 'taras', 'LC_TIME': 'uk_UA.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/lyrical/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/opt/sdformat_vendor/lib:/opt/ros/lyrical/opt/gz_tools_vendor/lib:/home/taras/ros2_lab2/install/lab2_pkg/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/taras', 'OLDPWD': '/home/taras/ros2_lab3', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'uk_UA.UTF-8', 'MANAGERPID': '3237', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '3274', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=36089f5da203ac55c1b33d9f6b088e56', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/taras/ros2_lab2/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'taras', 'MANAGERPIDFDID': '9047', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'taras', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/opt/ros/lyrical/opt/gz_tools_vendor/bin:/opt/ros/lyrical/bin:/home/taras/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': '31020a8abdbd4d71ab3d211f005c0f83', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': '1c0a9183899d65f7682bd21b6aaa6bf2', 'LC_ADDRESS': 'uk_UA.UTF-8', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'uk_UA.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'uk_UA.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.PN24Y3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/taras/ros2_lab2/install/lab2_pkg:/opt/ros/lyrical', 'SHELL': '/bin/bash', 'LC_NAME': 'uk_UA.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'uk_UA.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'uk_UA.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/taras/ros2_lab3/build/lab3_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=36089f5da203ac55c1b33d9f6b088e56', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/opt/ros/lyrical/opt/sdformat_vendor/lib/python:/home/taras/ros2_lab2/install/lab2_pkg/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'LC_NUMERIC': 'uk_UA.UTF-8', 'LC_PAPER': 'uk_UA.UTF-8', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical/opt/sdformat_vendor:/opt/ros/lyrical/opt/gz_tools_vendor:/home/taras/ros2_lab2/install/lab2_pkg:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical'}), 'shell': False}
+[6.853598] (lab3_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.853989] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/hotel_fsm_smacc2\n'}
+[6.854992] (lab3_pkg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/hotel_fsm_smacc2" to ""\n'}
+[6.855494] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/hotel_bt\n'}
+[6.856552] (lab3_pkg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/hotel_bt" to ""\n'}
+[6.856863] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/p_controller_sim\n'}
+[6.859430] (lab3_pkg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/taras/ros2_lab3/install/lab3_pkg/lib/lab3_pkg/p_controller_sim" to ""\n'}
+[6.859627] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/trees\n'}
+[6.859761] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/trees/hotel_cleaning.xml\n'}
+[6.859910] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/urdf\n'}
+[6.860025] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/urdf/single_joint_robot.urdf\n'}
+[6.860429] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/config\n'}
+[6.860762] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/config/controllers.yaml\n'}
+[6.861282] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/launch\n'}
+[6.862022] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/launch/ros2_control_demo.launch.py\n'}
+[6.862844] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/scripts\n'}
+[6.863111] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/scripts/plot_results.py\n'}
+[6.863663] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/ament_index/resource_index/package_run_dependencies/lab3_pkg\n'}
+[6.863834] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/ament_index/resource_index/parent_prefix_path/lab3_pkg\n'}
+[6.864003] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/environment/ament_prefix_path.sh\n'}
+[6.864313] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/environment/ament_prefix_path.dsv\n'}
+[6.864535] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/environment/path.sh\n'}
+[6.864960] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/environment/path.dsv\n'}
+[6.865699] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.bash\n'}
+[6.865892] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.fish\n'}
+[6.866055] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.sh\n'}
+[6.866205] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.zsh\n'}
+[6.866413] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/local_setup.dsv\n'}
+[6.866556] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/package.dsv\n'}
+[6.866707] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/ament_index/resource_index/packages/lab3_pkg\n'}
+[6.866835] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/cmake/lab3_pkgConfig.cmake\n'}
+[6.867228] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/cmake/lab3_pkgConfig-version.cmake\n'}
+[6.867368] (lab3_pkg) StdoutLine: {'line': b'-- Installing: /home/taras/ros2_lab3/install/lab3_pkg/share/lab3_pkg/package.xml\n'}
+[6.869318] (lab3_pkg) CommandEnded: {'returncode': 0}
+[6.899095] (lab3_pkg) JobEnded: {'identifier': 'lab3_pkg', 'rc': 0}
+[6.899751] (-) EventReactorShutdown: {}

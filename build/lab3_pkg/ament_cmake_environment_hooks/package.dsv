@@ -1,0 +1,5 @@
+source;share/lab3_pkg/local_setup.bash
+source;share/lab3_pkg/local_setup.dsv
+source;share/lab3_pkg/local_setup.fish
+source;share/lab3_pkg/local_setup.sh
+source;share/lab3_pkg/local_setup.zsh
